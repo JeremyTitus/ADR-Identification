@@ -10,8 +10,8 @@ Educational analysis of 18 fictional, de-identified ICSR narratives
 - [`adr_identification_report.md`](./adr_identification_report.md) — structured ADR identification table with per-case rationale.
 
 ## Source data (copied verbatim from the training pack)
-- [`data/case_scenarios.csv`](./data/case_scenarios.md)
-- [`data/field_guide.csv`](./data/field_guide.md)
+- [`data/case_scenarios.md`](./data/case_scenarios.md)
+- [`data/field_guide.md`](./data/field_guide.md)
 
 ## Scope
 Suspect-product attribution, adverse-event extraction, time-to-onset, and
