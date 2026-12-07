@@ -1,9 +1,9 @@
 # ADR Identification Report
-## Synthetic Pharmacovigilance Training Pack — ADR Identification Basics
+## ADR Identification Basics
 
-**Repository:** ADR-Identification
-**Analyst:** Jeremy Samuel Titus.
-**Date:** 7/12/2026.
+**Repository:** adr-identification-basics
+**Analyst:** Jeremy Samuel Titus
+**Date:** 7<sup>th</sup> December 2026
 **Scope:** Educational analysis of 18 fictional, de-identified case narratives.
 **Disclaimer:** All cases and identifiers are fictional. This is not clinical
 care and not a regulatory submission. No causality is inferred from reporting
@@ -72,7 +72,7 @@ clinical intake records, producing one structured ADR identification row per cas
 ## 5. Descriptive summary (not a signal analysis)
 
 - Cases: 18. All valid ICSRs on minimum criteria.
-- Onset range: **1–21 days** (median 12.5 days).
+- Onset range: **1–21 days** (median **14 days**).
 - Most frequent suspect: Amoxicillin and Atorvastatin (3 each), then Metformin,
   Amlodipine, Ciprofloxacin, Sertraline, Omeprazole, Losartan (2 each).
 - Seriousness as recorded: Medically important **10**, Hospitalisation **5**,
