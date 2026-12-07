@@ -3,7 +3,7 @@
 
 **Repository:** ADR-Identification
 **Analyst:** Jeremy Samuel Titus.
-**Date:** 7/12/2026
+**Date:** 7/12/2026.
 **Scope:** Educational analysis of 18 fictional, de-identified case narratives.
 **Disclaimer:** All cases and identifiers are fictional. This is not clinical
 care and not a regulatory submission. No causality is inferred from reporting
